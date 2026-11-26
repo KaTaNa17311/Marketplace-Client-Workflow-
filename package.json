@@ -1,0 +1,8 @@
+{
+  "name": "advohq-marketplace-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.13"},
+  "scripts": {"start": "node src/server.mjs", "dev": "node src/server.mjs"}
+}
